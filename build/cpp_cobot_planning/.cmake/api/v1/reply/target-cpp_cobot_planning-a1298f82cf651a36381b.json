@@ -2,7 +2,7 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "generating_waypoints"
+			"path" : "cpp_cobot_planning"
 		}
 	],
 	"backtrace" : 1,
@@ -30,7 +30,7 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 24,
+				"line" : 13,
 				"parent" : 0
 			},
 			{
@@ -42,7 +42,7 @@
 			{
 				"command" : 3,
 				"file" : 0,
-				"line" : 29,
+				"line" : 18,
 				"parent" : 0
 			},
 			{
@@ -60,7 +60,7 @@
 			{
 				"command" : 5,
 				"file" : 0,
-				"line" : 25,
+				"line" : 14,
 				"parent" : 0
 			},
 			{
@@ -521,7 +521,7 @@
 			]
 		}
 	],
-	"id" : "generating_waypoints::@6890427a1f51a3e7e1df",
+	"id" : "cpp_cobot_planning::@6890427a1f51a3e7e1df",
 	"install" : 
 	{
 		"destinations" : 
@@ -545,7 +545,7 @@
 				"role" : "flags"
 			},
 			{
-				"fragment" : "-Wl,-rpath,/home/sanjay/ws_moveit2/install/moveit_ros_planning_interface/lib:/home/sanjay/ws_moveit2/install/moveit_ros_move_group/lib:/opt/ros/humble/lib:/home/sanjay/ws_moveit2/install/moveit_ros_warehouse/lib:/home/sanjay/ws_moveit2/install/moveit_ros_planning/lib:/home/sanjay/ws_moveit2/install/moveit_ros_occupancy_map_monitor/lib:/home/sanjay/ws_moveit2/install/moveit_core/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/home/sanjay/ws_moveit2/install/srdfdom/lib:",
+				"fragment" : "-Wl,-rpath,/home/sanjay/ws_moveit2/install/moveit_ros_planning_interface/lib:/home/sanjay/ws_moveit2/install/moveit_ros_move_group/lib:/home/sanjay/ws_moveit2/install/moveit_core/lib:/home/sanjay/ws_moveit2/install/srdfdom/lib:/opt/ros/humble/lib:/home/sanjay/ws_moveit2/install/moveit_ros_warehouse/lib:/home/sanjay/ws_moveit2/install/moveit_ros_planning/lib:/home/sanjay/ws_moveit2/install/moveit_ros_occupancy_map_monitor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:",
 				"role" : "libraries"
 			},
 			{
@@ -1603,8 +1603,8 @@
 		],
 		"language" : "CXX"
 	},
-	"name" : "generating_waypoints",
-	"nameOnDisk" : "generating_waypoints",
+	"name" : "cpp_cobot_planning",
+	"nameOnDisk" : "cpp_cobot_planning",
 	"paths" : 
 	{
 		"build" : ".",
@@ -1625,7 +1625,7 @@
 		{
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
-			"path" : "src/generating_waypoints.cpp",
+			"path" : "src/cpp_cobot_planning.cpp",
 			"sourceGroupIndex" : 0
 		}
 	],

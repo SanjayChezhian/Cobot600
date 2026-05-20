@@ -2,7 +2,7 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "cpp_cobot_planning"
+			"path" : "reading_joint_states"
 		}
 	],
 	"backtrace" : 1,
@@ -30,7 +30,7 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 13,
+				"line" : 35,
 				"parent" : 0
 			},
 			{
@@ -42,7 +42,7 @@
 			{
 				"command" : 3,
 				"file" : 0,
-				"line" : 18,
+				"line" : 41,
 				"parent" : 0
 			},
 			{
@@ -60,7 +60,7 @@
 			{
 				"command" : 5,
 				"file" : 0,
-				"line" : 14,
+				"line" : 36,
 				"parent" : 0
 			},
 			{
@@ -167,6 +167,11 @@
 					"backtrace" : 7,
 					"isSystem" : true,
 					"path" : "/opt/ros/humble/include/rclcpp"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/opt/ros/humble/include/sensor_msgs"
 				},
 				{
 					"backtrace" : 4,
@@ -356,11 +361,6 @@
 				{
 					"backtrace" : 4,
 					"isSystem" : true,
-					"path" : "/opt/ros/humble/include/sensor_msgs"
-				},
-				{
-					"backtrace" : 4,
-					"isSystem" : true,
 					"path" : "/opt/ros/humble/include/octomap_msgs"
 				},
 				{
@@ -521,7 +521,7 @@
 			]
 		}
 	],
-	"id" : "cpp_cobot_planning::@6890427a1f51a3e7e1df",
+	"id" : "reading_joint_states::@6890427a1f51a3e7e1df",
 	"install" : 
 	{
 		"destinations" : 
@@ -545,7 +545,7 @@
 				"role" : "flags"
 			},
 			{
-				"fragment" : "-Wl,-rpath,/home/sanjay/ws_moveit2/install/moveit_ros_planning_interface/lib:/home/sanjay/ws_moveit2/install/moveit_ros_move_group/lib:/opt/ros/humble/lib:/home/sanjay/ws_moveit2/install/moveit_ros_warehouse/lib:/home/sanjay/ws_moveit2/install/moveit_ros_planning/lib:/home/sanjay/ws_moveit2/install/moveit_ros_occupancy_map_monitor/lib:/home/sanjay/ws_moveit2/install/moveit_core/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/home/sanjay/ws_moveit2/install/srdfdom/lib:",
+				"fragment" : "-Wl,-rpath,/home/sanjay/ws_moveit2/install/moveit_ros_planning_interface/lib:/home/sanjay/ws_moveit2/install/moveit_ros_move_group/lib:/home/sanjay/ws_moveit2/install/moveit_core/lib:/home/sanjay/ws_moveit2/install/srdfdom/lib:/opt/ros/humble/lib:/home/sanjay/ws_moveit2/install/moveit_ros_warehouse/lib:/home/sanjay/ws_moveit2/install/moveit_ros_planning/lib:/home/sanjay/ws_moveit2/install/moveit_ros_occupancy_map_monitor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:",
 				"role" : "libraries"
 			},
 			{
@@ -940,6 +940,7 @@
 				"role" : "libraries"
 			},
 			{
+				"backtrace" : 4,
 				"fragment" : "/opt/ros/humble/lib/libsensor_msgs__rosidl_typesupport_fastrtps_c.so",
 				"role" : "libraries"
 			},
@@ -964,6 +965,7 @@
 				"role" : "libraries"
 			},
 			{
+				"backtrace" : 4,
 				"fragment" : "/opt/ros/humble/lib/libsensor_msgs__rosidl_typesupport_introspection_c.so",
 				"role" : "libraries"
 			},
@@ -988,6 +990,7 @@
 				"role" : "libraries"
 			},
 			{
+				"backtrace" : 4,
 				"fragment" : "/opt/ros/humble/lib/libsensor_msgs__rosidl_typesupport_fastrtps_cpp.so",
 				"role" : "libraries"
 			},
@@ -1012,6 +1015,7 @@
 				"role" : "libraries"
 			},
 			{
+				"backtrace" : 4,
 				"fragment" : "/opt/ros/humble/lib/libsensor_msgs__rosidl_typesupport_introspection_cpp.so",
 				"role" : "libraries"
 			},
@@ -1036,6 +1040,7 @@
 				"role" : "libraries"
 			},
 			{
+				"backtrace" : 4,
 				"fragment" : "/opt/ros/humble/lib/libsensor_msgs__rosidl_typesupport_cpp.so",
 				"role" : "libraries"
 			},
@@ -1068,6 +1073,7 @@
 				"role" : "libraries"
 			},
 			{
+				"backtrace" : 4,
 				"fragment" : "/opt/ros/humble/lib/libsensor_msgs__rosidl_generator_py.so",
 				"role" : "libraries"
 			},
@@ -1076,6 +1082,7 @@
 				"role" : "libraries"
 			},
 			{
+				"backtrace" : 4,
 				"fragment" : "/opt/ros/humble/lib/libsensor_msgs__rosidl_typesupport_c.so",
 				"role" : "libraries"
 			},
@@ -1084,6 +1091,7 @@
 				"role" : "libraries"
 			},
 			{
+				"backtrace" : 4,
 				"fragment" : "/opt/ros/humble/lib/libsensor_msgs__rosidl_generator_c.so",
 				"role" : "libraries"
 			},
@@ -1457,18 +1465,6 @@
 				"role" : "libraries"
 			},
 			{
-				"fragment" : "/opt/ros/humble/lib/libgeometry_msgs__rosidl_typesupport_introspection_c.so",
-				"role" : "libraries"
-			},
-			{
-				"fragment" : "/opt/ros/humble/lib/libstd_msgs__rosidl_typesupport_introspection_c.so",
-				"role" : "libraries"
-			},
-			{
-				"fragment" : "/opt/ros/humble/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_c.so",
-				"role" : "libraries"
-			},
-			{
 				"fragment" : "/opt/ros/humble/lib/libgeometry_msgs__rosidl_typesupport_fastrtps_cpp.so",
 				"role" : "libraries"
 			},
@@ -1490,6 +1486,18 @@
 			},
 			{
 				"fragment" : "/opt/ros/humble/lib/librmw.so",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/opt/ros/humble/lib/libgeometry_msgs__rosidl_typesupport_introspection_c.so",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/opt/ros/humble/lib/libstd_msgs__rosidl_typesupport_introspection_c.so",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/opt/ros/humble/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_c.so",
 				"role" : "libraries"
 			},
 			{
@@ -1533,6 +1541,14 @@
 				"role" : "libraries"
 			},
 			{
+				"fragment" : "/opt/ros/humble/lib/libgeometry_msgs__rosidl_typesupport_c.so",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/opt/ros/humble/lib/libgeometry_msgs__rosidl_generator_c.so",
+				"role" : "libraries"
+			},
+			{
 				"fragment" : "/opt/ros/humble/lib/libstd_msgs__rosidl_generator_py.so",
 				"role" : "libraries"
 			},
@@ -1541,19 +1557,11 @@
 				"role" : "libraries"
 			},
 			{
-				"fragment" : "/opt/ros/humble/lib/libgeometry_msgs__rosidl_typesupport_c.so",
-				"role" : "libraries"
-			},
-			{
 				"fragment" : "/opt/ros/humble/lib/libstd_msgs__rosidl_typesupport_c.so",
 				"role" : "libraries"
 			},
 			{
 				"fragment" : "/opt/ros/humble/lib/libbuiltin_interfaces__rosidl_typesupport_c.so",
-				"role" : "libraries"
-			},
-			{
-				"fragment" : "/opt/ros/humble/lib/libgeometry_msgs__rosidl_generator_c.so",
 				"role" : "libraries"
 			},
 			{
@@ -1603,8 +1611,8 @@
 		],
 		"language" : "CXX"
 	},
-	"name" : "cpp_cobot_planning",
-	"nameOnDisk" : "cpp_cobot_planning",
+	"name" : "reading_joint_states",
+	"nameOnDisk" : "reading_joint_states",
 	"paths" : 
 	{
 		"build" : ".",
@@ -1625,7 +1633,7 @@
 		{
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
-			"path" : "src/cpp_cobot_planning.cpp",
+			"path" : "src/reading_jointstates.cpp",
 			"sourceGroupIndex" : 0
 		}
 	],

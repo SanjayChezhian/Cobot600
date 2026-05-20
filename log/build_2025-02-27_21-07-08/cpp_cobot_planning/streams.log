@@ -1,0 +1,77 @@
+[0.017s] Invoking command in '/home/sanjay/Desktop/cobot600/build/cpp_cobot_planning': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sanjay/ws_moveit2/install/moveit_configs_utils:/home/sanjay/ws_moveit2/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake --build /home/sanjay/Desktop/cobot600/build/cpp_cobot_planning -- -j22 -l22
+[0.044s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.145s] -- Found moveit_ros_planning_interface: 2.5.5 (/home/sanjay/ws_moveit2/install/moveit_ros_planning_interface/share/moveit_ros_planning_interface/cmake)
+[0.152s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread 
+[0.173s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.174s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.177s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.184s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.193s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.294s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[0.311s] -- Found parameter_traits: 0.3.9 (/opt/ros/humble/share/parameter_traits/cmake)
+[0.327s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.329s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.407s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.435s] -- Found rclcpp_lifecycle: 16.0.10 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[0.448s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem 
+[0.480s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[0.499s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.566s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[0.585s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options 
+[0.598s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+[0.619s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.674s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.674s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/sanjay/Desktop/cobot600/src/cpp_cobot_planning/include>
+[0.674s] -- Configured cppcheck exclude dirs and/or files: 
+[0.674s] -- Added test 'lint_cmake' to check CMake code style
+[0.676s] -- Added test 'uncrustify' to check C / C++ code style
+[0.676s] -- Configured uncrustify additional arguments: 
+[0.676s] -- Added test 'xmllint' to check XML markup files
+[0.677s] -- Configuring done
+[0.712s] -- Generating done
+[0.720s] -- Build files have been written to: /home/sanjay/Desktop/cobot600/build/cpp_cobot_planning
+[0.754s] [35m[1mConsolidate compiler generated dependencies of target cpp_cobot_planning[0m
+[0.754s] [35m[1mConsolidate compiler generated dependencies of target reading_joint_states[0m
+[0.757s] [35m[1mConsolidate compiler generated dependencies of target generating_waypoints[0m
+[0.780s] [ 16%] [32mBuilding CXX object CMakeFiles/cpp_cobot_planning.dir/src/cpp_cobot_planning.cpp.o[0m
+[0.780s] [ 33%] [32mBuilding CXX object CMakeFiles/reading_joint_states.dir/src/reading_jointstates.cpp.o[0m
+[0.781s] [ 50%] [32mBuilding CXX object CMakeFiles/generating_waypoints.dir/src/generating_waypoints.cpp.o[0m
+[4.227s] [01m[K/home/sanjay/Desktop/cobot600/src/cpp_cobot_planning/src/generating_waypoints.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[4.227s] [01m[K/home/sanjay/Desktop/cobot600/src/cpp_cobot_planning/src/generating_waypoints.cpp:96:107:[m[K [01;35m[Kwarning: [m[K‘[01m[Kusing MoveItErrorCode = class moveit::core::MoveItErrorCode[m[K’ is deprecated: Use moveit::core::MoveItErrorCode [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[4.227s]    96 |         bool plan_success = (move_group.plan(motion_plan) == moveit::planning_interface::MoveItErrorCode::[01;35m[KSUCCESS[m[K);
+[4.227s]       |                                                                                                           [01;35m[K^~~~~~~[m[K
+[4.227s] In file included from [01m[K/home/sanjay/Desktop/cobot600/src/cpp_cobot_planning/src/generating_waypoints.cpp:8[m[K:
+[4.227s] [01m[K/home/sanjay/ws_moveit2/install/moveit_ros_planning_interface/include/moveit/move_group_interface/move_group_interface.h:71:7:[m[K [01;36m[Knote: [m[Kdeclared here
+[4.227s]    71 | using [01;36m[KMoveItErrorCode[m[K [[deprecated("Use moveit::core::MoveItErrorCode")]] = moveit::core::MoveItErrorCode;
+[4.227s]       |       [01;36m[K^~~~~~~~~~~~~~~[m[K
+[6.575s] [ 66%] [32m[1mLinking CXX executable cpp_cobot_planning[0m
+[6.851s] [ 66%] Built target cpp_cobot_planning
+[7.514s] [ 83%] [32m[1mLinking CXX executable generating_waypoints[0m
+[7.841s] [ 83%] Built target generating_waypoints
+[11.598s] [100%] [32m[1mLinking CXX executable reading_joint_states[0m
+[12.303s] [100%] Built target reading_joint_states
+[12.316s] Invoked command in '/home/sanjay/Desktop/cobot600/build/cpp_cobot_planning' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sanjay/ws_moveit2/install/moveit_configs_utils:/home/sanjay/ws_moveit2/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake --build /home/sanjay/Desktop/cobot600/build/cpp_cobot_planning -- -j22 -l22
+[12.319s] Invoking command in '/home/sanjay/Desktop/cobot600/build/cpp_cobot_planning': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sanjay/ws_moveit2/install/moveit_configs_utils:/home/sanjay/ws_moveit2/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake --install /home/sanjay/Desktop/cobot600/build/cpp_cobot_planning
+[12.325s] -- Install configuration: ""
+[12.325s] -- Installing: /home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/lib/cpp_cobot_planning/cpp_cobot_planning
+[12.325s] -- Set runtime path of "/home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/lib/cpp_cobot_planning/cpp_cobot_planning" to ""
+[12.325s] -- Installing: /home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/lib/cpp_cobot_planning/generating_waypoints
+[12.326s] -- Set runtime path of "/home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/lib/cpp_cobot_planning/generating_waypoints" to ""
+[12.326s] -- Installing: /home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/lib/cpp_cobot_planning/reading_joint_states
+[12.331s] -- Set runtime path of "/home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/lib/cpp_cobot_planning/reading_joint_states" to ""
+[12.331s] -- Up-to-date: /home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/share/ament_index/resource_index/package_run_dependencies/cpp_cobot_planning
+[12.331s] -- Installing: /home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/share/ament_index/resource_index/parent_prefix_path/cpp_cobot_planning
+[12.332s] -- Up-to-date: /home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/share/cpp_cobot_planning/environment/ament_prefix_path.sh
+[12.332s] -- Installing: /home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/share/cpp_cobot_planning/environment/ament_prefix_path.dsv
+[12.332s] -- Up-to-date: /home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/share/cpp_cobot_planning/environment/path.sh
+[12.332s] -- Installing: /home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/share/cpp_cobot_planning/environment/path.dsv
+[12.332s] -- Up-to-date: /home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/share/cpp_cobot_planning/local_setup.bash
+[12.332s] -- Up-to-date: /home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/share/cpp_cobot_planning/local_setup.sh
+[12.332s] -- Up-to-date: /home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/share/cpp_cobot_planning/local_setup.zsh
+[12.332s] -- Installing: /home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/share/cpp_cobot_planning/local_setup.dsv
+[12.332s] -- Installing: /home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/share/cpp_cobot_planning/package.dsv
+[12.332s] -- Up-to-date: /home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/share/ament_index/resource_index/packages/cpp_cobot_planning
+[12.332s] -- Up-to-date: /home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/share/cpp_cobot_planning/cmake/cpp_cobot_planningConfig.cmake
+[12.332s] -- Up-to-date: /home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/share/cpp_cobot_planning/cmake/cpp_cobot_planningConfig-version.cmake
+[12.332s] -- Up-to-date: /home/sanjay/Desktop/cobot600/install/cpp_cobot_planning/share/cpp_cobot_planning/package.xml
+[12.335s] Invoked command in '/home/sanjay/Desktop/cobot600/build/cpp_cobot_planning' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sanjay/ws_moveit2/install/moveit_configs_utils:/home/sanjay/ws_moveit2/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake --install /home/sanjay/Desktop/cobot600/build/cpp_cobot_planning
